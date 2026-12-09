@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use or adapt this example app, please cite it using these metadata."
+type: software
+title: "falconry mews weights audit trail built with Pixeltable"
+abstract: "Falconry mews weight log with an audit trail: parse scale readings, keep bad cells as errors, pin versions for the vet, revert a bad batch, and detect a pinned version whose number was reused."
+authors:
+  - given-names: "Pierre"
+    family-names: "Brunelle"
+repository-code: "https://github.com/pierrebrunelle/pixeltable-falconry-mews-weights"
+url: "https://pierrebrunelle.github.io/awesome-pixeltable-apps/"
+license: Apache-2.0
+version: "0.1.0"
+date-released: 2026-12-09
+keywords:
+  - "pixeltable"
+  - "pixeltable-example"
+  - "python"
+  - "data-versioning"
+  - "falconry"
+  - "audit-log"
+  - "multimodal"
+  - "ai"
+  - "data-infrastructure"
+  - "computed-columns"

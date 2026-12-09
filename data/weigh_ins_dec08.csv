@@ -1,0 +1,4 @@
+bird_id,weighed_at,raw_reading,target_g,food_g,handler,note
+juno,2026-12-08T07:40:00,719 g,712.0,71,ana,
+pip,2026-12-08T07:40:00,109 g,108.0,11,ana,
+moth,2026-12-08T07:40:00,321 g,318.0,32,ana,

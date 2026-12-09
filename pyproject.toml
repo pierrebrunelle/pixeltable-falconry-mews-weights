@@ -1,0 +1,20 @@
+[project]
+name = "pixeltable-falconry-mews-weights"
+version = "0.1.0"
+description = "Falconry mews weight log with an audit trail: parse scale readings, keep bad cells as errors, pin versions for the vet, revert a bad batch, and detect a pinned version whose number was reused - built with Pixeltable"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+authors = [{ name = "Pierre Brunelle" }]
+keywords = ["pixeltable", "multimodal", "ai", "computed-columns", "data-infrastructure", "falconry-mews-weights"]
+dependencies = [
+    "pixeltable>=0.7.27",
+    "opentelemetry-sdk<1.46",
+    "opentelemetry-exporter-otlp-proto-http<1.46",
+    "opentelemetry-exporter-otlp-proto-grpc<1.46",
+]
+
+[project.urls]
+Homepage = "https://pixeltable.com"
+Documentation = "https://docs.pixeltable.com"
+Pixeltable = "https://github.com/pixeltable/pixeltable"
